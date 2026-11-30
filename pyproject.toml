@@ -10,7 +10,7 @@ dependencies = [
   "langchain-openai==1.7.3",
   "langchain-anthropic==1.7.7",
   "langchain-google-genai==4.4.2",
-  "fastapi==0.162.0",
+  "fastapi==0.165.0",
   "uvicorn==0.54.0",
   "websockets==17.4",
   "pydantic==2.14.2",
